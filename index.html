@@ -1,0 +1,155 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+    <title>WideAwake - Never Sleep Again!!!</title>
+    <style>
+        body {
+            background-color: #000000;
+            background-image: url('https://web.archive.org/web/20091027005003im_/http://www.geocities.com/clipart/pbi/backgrounds/Generic/starbg.gif');
+            color: #00FF00;
+            font-family: "Comic Sans MS", "Times New Roman", serif;
+        }
+
+        a:link {
+            color: #FF00FF;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        a:visited {
+            color: #FF0000;
+        }
+
+        a:hover {
+            color: #FFFF00;
+            cursor: crosshair;
+        }
+
+        h1 {
+            color: #FFFF00;
+            text-align: center;
+            text-shadow: 2px 2px #FF0000;
+        }
+
+        h2 {
+            color: #00FFFF;
+            border-bottom: 3px dashed #FF00FF;
+            background-color: #000080;
+            padding: 5px;
+        }
+
+        .container {
+            width: 800px;
+            margin: 0 auto;
+            background-color: rgba(0, 0, 0, 0.8);
+            border: 5px ridge #00FFFF;
+            padding: 20px;
+        }
+
+        .code-box {
+            background-color: #000080;
+            color: #FFFFFF;
+            font-family: "Courier New", Courier, monospace;
+            padding: 10px;
+            border: 3px inset #C0C0C0;
+            width: 80%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>
+            <marquee scrollamount="15" width="80%"> WIDEAWAKE v1.1 </marquee>
+        </h1>
+
+        <center>
+            <i>
+                <font size="5" color="#FF0000">
+                    <blink>DON'T LET YOUR PC FALL ASLEEP!!!</blink>
+                </font>
+            </i>
+            <br></br>
+            <i>
+                <font size="2" color="#FF0000">
+                    <blink>(and make your ms teams status always green)</blink>
+                </font>
+            </i>
+        </center>
+
+        <br>
+        <hr width="75%" color="#FF00FF">
+
+        <p>
+            <font size="4"><b>WideAwake</b> is a lightweight windows utility that prevents your computer from sleeping,
+                locking or turning off the screen. inspired by <i>caffeine</i>, it pings the windows api and simulates
+                mouse movement in order to stay online with the os and other apps running in the background</font>
+        </p>
+
+        <h2>??how it works??</h2>
+        <p>WideAwake communicates directly with the windows kernel using the
+            <code><font color="#FFFF00" size="4">SetThreadExecutionState</font></code> api. it tells the system that the
+            display and the system are currently required, effectively pausing the idle timer. hacker stuff, basically
+            o.O
+        </p>
+
+        <h2>@_@ installation and usage</h2>
+        <ol>
+            <li>download the latest <b>WideAwake.exe</b></li>
+            <li>double click the file to run it</li>
+            <li>icon should appear in the app tray (look in the bottom right corner of your screen!!)</li>
+        </ol>
+
+        <h2>building from source ;p</h2>
+        <p>if you want to build the .exe yourself ^^</p>
+        <ul>
+            <li>install the .NET 10.0 SDK</li>
+            <li>clone this repo</li>
+            <li>run the following command in the project folder:</li>
+        </ul>
+
+        <center>
+            <div class="code-box">
+                dotnet publish -c Release -r win-x64
+            </div>
+        </center>
+
+        <p>the app should be ready under <code>bin/Release/net8.0-windows/win-x64/publish/</code></p>
+
+        <hr width="75%" color="#FF00FF">
+        <div style="margin: 20px;">
+            <a href="https://github.com/JPacoch/WideAwake/releases/latest/download/WideAwake.exe"
+                style="text-decoration: none;">
+                <button
+                    style="background-color: #00FF00; color: #000000; font-family: 'Comic Sans MS'; font-weight: bold; font-size: 20px; padding: 10px 20px; border: 5px outset #00FF00; cursor: pointer;">
+                    <blink>💾 CLICK HERE TO DOWNLOAD WideAwake.exe NOW!! 💾</blink>
+                </button>
+            </a>
+        </div>
+        <center>
+            <h2>cool links d(-_-)b</h2>
+            <table border="5" cellpadding="15" bordercolor="#00FFFF">
+                <tr>
+                    <td bgcolor="#000080"><a href="https://github.com/JPacoch/WideAwake" target="_blank">
+                            source code (GitHub)</a></td>
+                    <td bgcolor="#800080"><a href="https://www.jakubpacocha.com/" target="_blank">
+                            personal homepage</a></td>
+                </tr>
+            </table>
+            <br></br>
+
+            <table border="2" bordercolor="#FFFFFF" bgcolor="#000000">
+                <tr>
+                    <td>
+                        <font size="2" color="#00FFFF">you are visitor number: <b>0002136</b></font>
+                    </td>
+                </tr>
+            </table>
+        </center>
+    </div>
+
+</body>
+
+</html>
